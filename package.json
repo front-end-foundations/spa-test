@@ -1,0 +1,14 @@
+{
+  "name": "flexnav-master",
+  "version": "1.0.0",
+  "description": "learning locations",
+  "main": "index.js",
+  "scripts": {
+    "start": "browser-sync app -w --port 1234"
+  },
+  "author": "Daniel",
+  "license": "ISC",
+  "dependencies": {
+    "browser-sync": "^3.0.4"
+  }
+}
